@@ -1,0 +1,187 @@
+“O‘rganishni mustahkamlash (Reinforcement Learning)”
+fanidan yakuniy nazorat savollari
+1. Thorndike va Skinner tajribalari RLning rivojlanish tarixida qanday asosiy g‘oyalarni
+shakllantirishini izohlab bering (trial-and-error o‘rganish, mukofot va jazoning xatti-harakatlarga
+ta’siri, motivatsiya va o‘rganish mexanizmini tushuntiring).
+2. RL va klassik nazorat nazariyasi o‘rtasidagi farqlarni izohlab bering (dinamik o‘rganish jarayoni,
+real vaqt feedback, mukofot asosida qaror qabul qilishni tushuntiring).
+3. Agent tushunchasi RL jarayonlarida qanday funksional rol bajarishini izohlab bering (muhit bilan
+interaktsiya, harakat tanlash, mukofot yig‘ish va strategiyani tushuntiring).
+4. Muhit agentga qanday turdagi ma’lumotlarni qaytarishini va jarayonni formalizatsiya qilishni
+izohlab bering (holatlar, mukofotlar, keyingi holatlar, Markov jarayoni orqali tushuntiring).
+5. Holat (state) tushunchasi RL tizimida nimani ifodalashini izohlab bering (agent uchun muhim
+xususiyatlar, qaror qabul qilish konteksti, holat fazosini tushuntiring).
+6. Harakatlar fazosi agent qaror qabul qilish jarayoniga qanday ta’sir qilishini izohlab bering
+(harakatlar to‘plami, qarorlar xilma-xilligi, o‘rganish strategiyasini tushuntiring).
+7. Mukofot agent o‘rganish jarayonida qanday motivatsion mexanizm bo‘lishini izohlab bering
+(yaxshi xatti-harakatlarni mustahkamlash, qarorlarni optimallashtirish, strategiyani
+tushuntiring).
+8. Strategiya (policy) tushunchasini va deterministik hamda stokastik strategiyalar farqini izohlab
+bering (holatdan harakatga mappingni tushuntiring).
+9. Kompyuter o‘yinlari RL algoritmlarining rivojlanishiga qanday ta’sir ko‘rsatganini izohlab
+bering (simulyatsiya muhiti, tezkor feedback, agent xatti-harakatini tushuntiring).
+10. RLning sanoatdagi qo‘llanilishiga tipik misollarni izohlab bering (robotika, transport, tavsiya
+tizimlari, qaror qabul qilishni tushuntiring).
+11. RL muammosining MDP orqali formalizatsiya qilinishini izohlab bering (holatlar, harakatlar,
+mukofotlar va o‘tish ehtimolliklarini tushuntiring).
+12. Markov xususiyati nimani anglatishini va agent qarorlariga ta’sirini izohlab bering (tarixdan
+mustaqillikni tushuntiring).
+13. Katta holatlar fazosi MDPni yechishni qanday murakkablashtirishini izohlab bering (hisoblash
+yukini tushuntiring).
+14. O‘tish ehtimolliklari qanday aniqlanishini izohlab bering (statistik va tajribaviy yondashuvni
+tushuntiring).
+15. Mukofot funksiyasi va uning dizayni agent xulqiga ta’sirini izohlab bering (harakat qiymatini
+baholashni tushuntiring).
+16. Diskret va uzluksiz MDP modellari farqini izohlab bering (holat va harakatlar sonini
+tushuntiring).
+17. Deterministik MDPda o‘tish ehtimolliklari qanday bo‘lishini izohlab bering (tasodifiylik
+yo‘qligini tushuntiring).
+18. Epizodik va continuing MDP jarayonlari farqini izohlab bering (tugash nuqtasini tushuntiring).
+19. MDPda strategiya qiymati qanday aniqlanishini izohlab bering (kutilayotgan mukofotlar
+yig‘indisini tushuntiring).
+20. RLda maqsad funksiyasi va chegirma koeffitsientini izohlab bering (uzoq muddatli
+mukofotlarni tushuntiring).
+21. γ = 1 bo‘lganda o‘rganish jarayoni qanday o‘zgarishini izohlab bering (cheksiz ufqni
+tushuntiring).
+22. Optimal strategiyani topishda yuzaga keladigan muammolarni izohlab bering (katta fazolar va
+resurslarni tushuntiring).
+23. Eksponensial murakkablik qanday paydo bo‘lishini izohlab bering (holat-harakat
+kombinatsiyalarini tushuntiring).
+24. Eksploratsiya va ekspluatatsiya muvozanatini izohlab bering (yangi va mavjud bilimlarni
+tushuntiring).
+25. Tabular MDP usullari nima uchun real muammolarda yaroqsizligini izohlab bering (xotira va
+hisoblash cheklovlarini tushuntiring).
+26. Bellman kutish tenglamasining mohiyatini izohlab bering (rekursiv kutilma tamoyilini
+tushuntiring).
+27. Holat-qiymat funksiyasi V(s) nimani anglatishini izohlab bering (holatdan kutiladigan
+mukofotni tushuntiring).
+28. Harakat-qiymat funksiyasi Q(s,a) ma’nosini izohlab bering (holat va harakatga bog‘liq
+mukofotni tushuntiring).
+29. Bellman optimal tenglamasini izohlab bering (optimal qiymatni rekursiv hisoblashni
+tushuntiring).
+30. Qiymat iteratsiyasi algoritmi qanday ishlashini izohlab bering (takroriy yangilanishni
+tushuntiring).
+31. Strategiya iteratsiyasida siyosat baholash bosqichini izohlab bering (V(s) ni hisoblashni
+tushuntiring).
+32. Bellman tenglamalarining rekursiv tabiati afzalligini izohlab bering (hisoblashni
+soddalashtirishni tushuntiring).
+33. Bellman operatorining contraction xususiyatini izohlab bering (konvergentsiyani
+tushuntiring).
+34. Diskret holatlar uchun Bellman tenglamasi murakkabligini izohlab bering (hisoblash yukini
+tushuntiring).
+35. Optimal qiymat funksiyasi qanday aniqlanishini izohlab bering (maksimal kutilma tamoyilini
+tushuntiring).
+36. Q-funksiyaning optimal qiymatini baholashdagi muammolarni izohlab bering (katta fazolarni
+tushuntiring).
+37. Bellman xatosi qanday o‘lchanishini izohlab bering (farqlarni tushuntiring).
+38. Bellman zanjiri orqali strategiyani yangilash jarayonini izohlab bering (rekursiv
+optimallashtirishni tushuntiring).
+39. Bellman tenglamalarining aniq yechimi qachon mumkinligini izohlab bering (kichik fazolarni
+tushuntiring).
+40. Cheksiz ufqli MDPda barqarorlikni ta’minlashni izohlab bering (chegirma koeffitsientini
+tushuntiring).
+41. Monte-Karlo qiymat baholash usulining asosiy tamoyilini izohlab bering (epizodlar bo‘yicha
+o‘rtacha mukofotni tushuntiring).
+42. Epizod tugashini kutish cheklovini izohlab bering (uzluksiz muhitlarga mos kelmasligini
+tushuntiring).
+43. First-visit Monte-Karlo algoritmini izohlab bering (birinchi tashrifni tushuntiring).
+44. Every-visit Monte-Karlo usulini izohlab bering (har bir tashrifni tushuntiring).
+45. Monte-Karlo strategiya baholashda o‘rtacha qaytishlarni izohlab bering (o‘rtacha qiymatni
+tushuntiring).
+46. On-policy Monte-Karlo strategiya yangilashini izohlab bering (joriy strategiyaga moslashishni
+tushuntiring).
+47. Off-policy Monte-Karloda importance sampling rolini izohlab bering (og‘irliklarni
+tushuntiring).
+48. Importance samplingdagi yuqori dispersiya muammosini izohlab bering (barqarorlikni
+tushuntiring).
+49. Monte-Karlo usullarining konvergentsiya sharoitlarini izohlab bering (epizodlar sonini
+tushuntiring).
+50. Monte-Karlo usullarini cheksiz jarayonlarga moslashtirishni izohlab bering (segmentatsiyani
+tushuntiring).
+51. Deterministik strategiyalar uchun Monte-Karlo samaradorligini izohlab bering (barqaror
+baholashni tushuntiring).
+52. Monte-Karlo usullari qaysi muhitlarda nomaqbul bo‘lishini izohlab bering (yuqori
+tasodifiylikni tushuntiring).
+53. Epizodik MDPlarda Monte-Karlo yondashuvining ustunliklarini izohlab bering (aniq
+qaytishlarni tushuntiring).
+54. Off-policy Monte-Karloda tasodifiylik ta’sirini izohlab bering (yangilanish notekisligini
+tushuntiring).
+55. Trajectory-based baholashning zaif tomonlarini izohlab bering (katta dispersiyani
+tushuntiring).
+56. TD(0) algoritmining Monte-Karlodan afzalligini izohlab bering (real vaqt yangilanishini
+tushuntiring).
+57. TD algoritmlarining bootstrap tabiatini izohlab bering (keyingi holat qiymatini tushuntiring).
+58. TD xatosi qanday hisoblanishini izohlab bering (mukofot va qiymat farqini tushuntiring).
+59. SARSA algoritmining yangilanish formulasini izohlab bering (on-policy yangilanishni
+tushuntiring).
+60. SARSAning on-policy xususiyati agent xulqiga ta’sirini izohlab bering (xavfsizroq
+strategiyani tushuntiring).
+61. Q-Learning va SARSA o‘rtasidagi farqni izohlab bering (off-policy va on-policy farqini
+tushuntiring).
+62. Q-Learningda max operatorining oqibatlarini izohlab bering (overestimationni tushuntiring).
+63. Off-policy Q-Learningdagi xavflarni izohlab bering (barqarorlik muammosini tushuntiring).
+64. ε-greedy strategiyasining keng qo‘llanish sababini izohlab bering (eksploratsiyani
+tushuntiring).
+65. TD-learning barqarorligi qachon buzilishini izohlab bering (katta learning rate ni tushuntiring).
+66. SARSA(λ) algoritmining qo‘shimcha xususiyatini izohlab bering (eligibility tracesni
+tushuntiring).
+67. Eligibility tracesning intuitiv ma’nosini izohlab bering (kechikkan mukofotni tushuntiring).
+68. Q-Learning konvergentsiyasi matematik kafolatlarini izohlab bering (γ < 1 shartini
+tushuntiring).
+69. SARSAda eksploratsiya darajasi oshishining ta’sirini izohlab bering (barqarorlikni
+tushuntiring).
+70. TD algoritmlarining ma’lumotlar korrelyatsiyasiga sezgirligini izohlab bering (barqarorlik
+pasayishini tushuntiring).
+71. Nash optimal strategiyasini topishda TD usullarining cheklovlarini izohlab bering (multi-agent
+muammolarni tushuntiring).
+72. Q-Learningda overestimation bias qanday yuzaga kelishini izohlab bering (max operator
+xatosini tushuntiring).
+73. TD(λ) algoritmidagi λ parametrining rolini izohlab bering (trace uzunligini tushuntiring).
+74. SARSA va Q-Learningni real muhitda tanlash omillarini izohlab bering (barqarorlik va xavfni
+tushuntiring).
+75. Xotirasiz TD usullarining oqibatlarini izohlab bering (sekin o‘rganishni tushuntiring).
+76. Q-funksiyani chiziqli modellar bilan yaqinlashtirishni izohlab bering (parametrik
+aproksimatsiyani tushuntiring).
+77. Funksiya yaqinlashtirishda overfitting muammosini izohlab bering (umumlashuvni
+tushuntiring).
+78. Neyron tarmoqlarning Q-funksiyani yaqinlashtirishdagi rolini izohlab bering (nolinearlikni
+tushuntiring).
+79. DQN arxitekturasi Q-Learningni qanday kengaytirishini izohlab bering (replay va target
+networkni tushuntiring).
+80. Replay memory nima uchun muhim ekanligini izohlab bering (korrelyatsiyani kamaytirishni
+tushuntiring).
+81. Replay memoryda ma’lumotlar korrelyatsiyasi qanday kamaytirilishini izohlab bering
+(random samplingni tushuntiring).
+82. Target network nima uchun kerakligini izohlab bering (barqaror yangilanishni tushuntiring).
+83. Target networkni sovuq yangilash afzalligini izohlab bering (gradient portlashini tushuntiring).
+84. DQN o‘qitishdagi barqarorlik muammolarini izohlab bering (dispersiya va gradientni
+tushuntiring).
+85. Double DQN overestimation biasni qanday kamaytirishini izohlab bering (max ajratilishini
+tushuntiring).
+86. Dueling DQN arxitekturasining ustunligini izohlab bering (V va A ni ajratishni tushuntiring).
+87. Prioritized Experience Replay qanday ishlashini izohlab bering (TD-xatoga asoslanishni
+tushuntiring).
+88. DQN qaysi muhitlarda samarasiz ishlashini izohlab bering (yuqori tasodifiylikni tushuntiring).
+89. Gradient portlashining oldini olish usullarini izohlab bering (target network va clippingni
+tushuntiring).
+90. DQNda soft update mexanizmini izohlab bering (sekin yangilanishni tushuntiring).
+91. Strategiya gradienti teoremasida gradientning matematik ifodasini izohlab bering
+(kutilayotgan mukofot hosilasini tushuntiring).
+92. Parametrik strategiya tanlashda muhim omillarni izohlab bering (holat fazosi va mukofotni
+tushuntiring).
+93. REINFORCE algoritmi trajektoriya bo‘yicha yangilanishni qanday bajarishini izohlab bering
+(gradient baholashni tushuntiring).
+94. REINFORCE algoritmidagi yuqori dispersiya sabablarini izohlab bering (butun trajektoriya
+ta’sirini tushuntiring).
+95. Baseline qo‘llash strategiya gradientini qanday barqarorlashtirishini izohlab bering
+(dispersiyani kamaytirishni tushuntiring).
+96. Actor–Critic arxitekturasi qanday ishlashini izohlab bering (actor va critic rollarini
+tushuntiring).
+97. Advantage funksiyasi nimani anglatishini va nima uchun kerakligini izohlab bering (harakat
+foydasini tushuntiring).
+98. A2C va A3C algoritmlarida parallel o‘qitish samaralarini izohlab bering (tezlik va
+barqarorlikni tushuntiring).
+99. DDPG algoritmi uzluksiz harakat fazosini qanday modellashtirishini izohlab bering (actor–
+critic yondashuvini tushuntiring).
+100. DDPGda replay buffer va target tarmoqlar barqarorlikni qanday ta’minlashini izohlab bering
+(tajribalarni aralashtirish va sekin yangilashni tushuntiring).
